@@ -1,0 +1,131 @@
+/* CONTENEDOR PRINCIPAL */
+.asistencia-wrapper {
+  width: 95%;
+  margin: 30px auto;
+  padding: 20px 40px;
+  background-color: #f4f4f4;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ENCABEZADO */
+.asistencia-header {
+  display: flex;
+  align-items: center; /* antes era flex-start */
+  gap: 25px;
+  background-color: white;
+  padding: 20px 25px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 25px;
+}
+
+
+.header-left img {
+  width: 90px;
+  height: auto;
+}
+
+.header-info h2 {
+  color: #4d0f0f;
+  margin: 0 0 5px 0;
+  font-size: 18px; /* antes era más grande por defecto (~24px) */
+  font-weight: bold;
+}
+.header-info p {
+  font-size: 13px;
+  margin: 2px 0;
+}
+
+.header-info h4 {
+  font-size: 14px;
+  margin: 3px 0;
+}
+
+.header-info a {
+  color: #3366cc;
+  font-size: 13px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.header-return {
+  align-self: flex-start;
+}
+
+.btn-regresar {
+  background: none;
+  border: none;
+  color: #4d0f0f;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn-regresar:hover {
+  text-decoration: underline;
+}
+
+/* TABLA */
+.tabla-asistencia {
+  width: 100%;
+  border-collapse: collapse; /* asegura que los bordes se unan */
+  background-color: white;
+  border-radius: 6px 6px 0 0;
+  overflow: hidden;
+  font-size: 14px;
+  border: 1px solid #ccc; /* borde externo */
+}
+.tabla-asistencia th,
+.tabla-asistencia td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ccc; /* añade borde a cada celda */
+}
+
+.tabla-asistencia th {
+  background-color: #800000;
+  color: white;
+  font-weight: bold;
+}
+
+.tabla-asistencia th:first-child,
+.tabla-asistencia td:first-child {
+  text-align: left;
+  padding-left: 20px;
+}
+.asistencia-celda {
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* ÍCONOS */
+.check-icon {
+  color: #005bbb;
+}
+
+.f-icon {
+  color: #cc0000;
+}
+
+/* BOTÓN GUARDAR */
+.guardar-asistencia {
+  margin-top: 30px;
+}
+
+.btn-guardar {
+  background-color: #000;
+  color: white;
+  font-weight: bold;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn-guardar:hover {
+  background-color: #333;
+}

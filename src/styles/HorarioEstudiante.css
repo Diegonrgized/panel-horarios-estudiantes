@@ -1,0 +1,209 @@
+:root {
+  --color-ucsg-background: #330015;
+  --color-ucsg: #70012f;
+  --color-text: #ffffff;
+}
+
+/* Contenedor principal */
+.horario-container {
+  padding: 0;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-ucsg-background);
+  min-height: 100vh;
+}
+
+/* Contenido del panel */
+.contenido-panel {
+  position: relative;
+  z-index: 1;
+}
+
+/* ====================== */
+/* Header UCSG            */
+/* ====================== */
+.encabezado-panel-estudiantes {
+  background-color: var(--color-ucsg-background);
+  padding: 10px 20px;
+  color: var(--color-text);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  height: 80px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.encabezado-panel-contenido {
+  display: flex;
+  align-items: center;
+}
+
+.logo-panel-estudiantes {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+  margin-right: 15px;
+}
+
+.fecha-actual {
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+  flex: 1;
+  color: var(--color-text);
+}
+
+.hora-actual {
+  font-size: 22px;
+  font-weight: bold;
+  background-color: #4d0022;
+  padding: 6px 14px;
+  border-radius: 8px;
+  color: var(--color-text);
+}
+
+/* ====================== */
+/* Contenedor de la tabla */
+/* ====================== */
+.tabla-container {
+  margin: 30px auto;
+  width: 95%;
+  max-width: 1200px;
+  background-color: var(--color-ucsg) !important;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  overflow-x: auto;
+  color: var(--color-text);
+}
+
+/* ====================== */
+/* Tabla de horarios con cuadrícula */
+/* ====================== */
+.tabla-horario {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 18px; /* 🔹 más grande */
+  text-align: center;
+  color: var(--color-text);
+  font-weight: bold; /* 🔹 negrita en todo el contenido */
+}
+
+.tabla-horario thead {
+  background-color: var(--color-ucsg-background) !important;
+  color: var(--color-text);
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.tabla-horario th,
+.tabla-horario td {
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Columna Hora resaltada */
+.tabla-horario td:nth-child(4) {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Filas alternadas */
+.tabla-horario tbody tr:nth-child(odd) {
+  background-color: var(--color-ucsg) !important;
+}
+
+.tabla-horario tbody tr:nth-child(even) {
+  background-color: #5a0126 !important;
+}
+
+.tabla-horario tbody tr:hover {
+  background-color: #8a0035 !important;
+}
+
+/* ====================== */
+/* Estados con colores claros y distintos */
+/* ====================== */
+.estado {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+  display: inline-block;
+  font-size: 15px;
+  text-transform: uppercase;
+}
+
+.estado-en-clase {
+  background-color: #28a745; /* verde brillante */
+  color: #fff;
+}
+
+.estado-por-iniciar {
+  background-color: #ffc107; /* amarillo */
+  color: #000;
+}
+
+.estado-finalizada {
+  background-color: #1eaccb; /* azul fuerte */
+  color: #fff;
+}
+
+.estado-pendiente {
+  background-color: #6c757d; /* gris neutro */
+  color: #fff;
+}
+
+/* 🔶 Nuevos estados */
+.estado-ausente {
+  background-color: #6f42c1; /* morado fuerte */
+  color: #fff;
+}
+
+.estado-no-llego {
+  background-color: #fd7e14; /* naranja */
+  color: #fff;
+}
+
+/* Mensaje cuando no hay clases */
+.sin-clases {
+  font-size: 18px;
+  color: var(--color-text);
+  text-align: center;
+  margin-top: 40px;
+  background-color: var(--color-ucsg);
+  padding: 20px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+/* ====================== */
+/* Responsive tweaks      */
+/* ====================== */
+@media (max-width: 768px) {
+  .tabla-container {
+    width: 98%;
+    padding: 12px;
+  }
+
+  .tabla-horario th,
+  .tabla-horario td {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .hora-actual {
+    font-size: 18px;
+  }
+
+  .encabezado-panel-estudiantes {
+    height: auto;
+    padding: 8px 16px;
+  }
+
+  .logo-panel-estudiantes {
+    height: 60px;
+  }
+}
